@@ -14,7 +14,7 @@ export default function Home() {
             alt="Premium Cafe Interior"
             className="w-full h-full object-cover scale-105"
           />
-          <div className="absolute inset-0 bg-black/40 backdrop-blur-[2px]"></div>
+          <div className="absolute inset-0 bg-black/40 backdrop-blur-[8px]"></div>
         </div>
 
         <div className="container relative z-10 px-4 text-center">
@@ -42,7 +42,7 @@ export default function Home() {
                 </Button>
               </Link>
               <Link to="/process">
-                <Button variant="outline" className="border-white/40 text-white hover:bg-white/10 px-10 py-7 text-lg rounded-full backdrop-blur-sm">
+                <Button variant="outline" className="border-white/40 text-primary hover:bg-white/10 px-10 py-7 text-lg rounded-full backdrop-blur-sm">
                   Our Process
                 </Button>
               </Link>
@@ -75,19 +75,19 @@ export default function Home() {
                 title: "Signature Espresso",
                 desc: "Dark, rich, and velvety with notes of dark chocolate.",
                 img: "https://storage.googleapis.com/dala-prod-public-storage/generated-images/b190ab27-a890-4061-b9c1-a281c416ca73/menu-espresso-57b4de0e-1776769097007.webp",
-                price: "$18.00"
+                price: "Ksh. 1,500"
               },
               {
                 title: "Golden Latte Blend",
                 desc: "A smooth medium roast perfect for creamy latte art.",
                 img: "https://storage.googleapis.com/dala-prod-public-storage/generated-images/b190ab27-a890-4061-b9c1-a281c416ca73/menu-latte-28145e98-1776769096223.webp",
-                price: "$20.00"
+                price: "Ksh. 1,800"
               },
               {
                 title: "Ethio-Origin Beans",
                 desc: "Floral and citrusy single origin from Ethiopian highlands.",
                 img: "https://storage.googleapis.com/dala-prod-public-storage/generated-images/b190ab27-a890-4061-b9c1-a281c416ca73/process-roasted-beans-8f9bffc8-1776769095261.webp",
-                price: "$24.00"
+                price: "Ksh. 2,200"
               }
             ].map((product, i) => (
               <motion.div
@@ -118,7 +118,7 @@ export default function Home() {
       </section>
 
       {/* Discovery Section */}
-      <section className="py-24 bg-[#4B3621] text-white">
+      <section className="py-24 bg-white text-[#2C1810]">
         <div className="container mx-auto px-4">
           <div className="flex flex-col md:flex-row items-center gap-16">
             <div className="flex-1">
@@ -130,7 +130,7 @@ export default function Home() {
             </div>
             <div className="flex-1">
               <h2 className="text-4xl md:text-5xl font-serif font-bold mb-6">Discover the Secret Behind Every Cup</h2>
-              <p className="text-white/70 text-lg mb-8 leading-relaxed">
+              <p className="text-[#2C1810]/70 text-lg mb-8 leading-relaxed">
                 From the careful selection of green cherries to the scientific precision of our roasting process, we leave nothing to chance. 
                 Our Master Roasters monitor every batch to ensure the unique character of each origin is preserved.
               </p>

@@ -14,7 +14,7 @@ export default function Footer() {
                 <Coffee className="w-6 h-6 text-[#D2B48C]" />
               </div>
               <span className="text-xl font-serif font-bold tracking-tight text-white">
-                ESTATE <span className="text-[#D2B48C]">ROASTERS</span>
+                WEINA <span className="text-[#D2B48C]">COFFEE</span>
               </span>
             </Link>
             <p className="text-white/60 leading-relaxed">
@@ -70,10 +70,10 @@ export default function Footer() {
         </div>
 
         <div className="pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-white/40">
-          <p>© 2024 Estate Roasters. All rights reserved.</p>
+          <p>© 2024 WEINA COFFEE. All rights reserved.</p>
           <div className="flex gap-8">
-            <a href="#" className="hover:text-white transition-colors">Privacy Policy</a>
-            <a href="#" className="hover:text-white transition-colors">Terms of Service</a>
+            <a href="/privacy-policy" className="hover:text-white transition-colors">Privacy Policy</a>
+            <a href="/terms-of-service" className="hover:text-white transition-colors">Terms of Service</a>
           </div>
         </div>
       </div>

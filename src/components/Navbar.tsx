@@ -42,7 +42,7 @@ export default function Navbar() {
               <Coffee className="w-6 h-6 text-[#D2B48C]" />
             </div>
             <span className="text-xl font-serif font-bold tracking-tight text-[#4B3621]">
-              ESTATE <span className="text-[#A67B5B]">ROASTERS</span>
+              WEINA <span className="text-[#A67B5B]">COFFEE</span>
             </span>
           </Link>
 
@@ -53,7 +53,7 @@ export default function Navbar() {
                 key={link.path}
                 to={link.path}
                 className={`text-sm font-medium transition-colors hover:text-[#A67B5B] ${
-                  location.pathname === link.path ? "text-[#4B3621] font-bold" : "text-[#4B3621]/70"
+                  location.pathname === link.path ? "text-[#A67B5B] font-bold" : "text-[#A67B5B]/70"
                 }`}
               >
                 {link.name}
